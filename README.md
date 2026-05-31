@@ -1,6 +1,9 @@
 # Zyra — Counselor Student Action Center
 
+![Counselor Student Action Center Dashboard](./dashboard.png)
+
 A full-stack feature that gives a counselor a focused view of a student's tasks, messages, and urgency level — with the ability to update task status in real time.
+
 
 ---
 
